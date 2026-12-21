@@ -1,0 +1,4 @@
+# Model Tiers
+Quality requirement maps to minimum tier: frontier -> flagship; high -> flagship for reasoning/agents/coding, mid otherwise; standard -> mid; basic -> small. Task type and quality are user-stated; the app never downgrades below the stated bar.
+Justification approach: tier placement follows each provider's own flagship/mid/small positioning on official pricing/model pages (see PRICING_SOURCES.md). TODO Pradeep add public benchmark/leaderboard links per tier (e.g. provider model cards, Artificial Analysis, LMSYS) checked before submission, with judgement notes where benchmarks disagree.
+Judgement notes: small models are recommended only for basic/standard quality or the stated 60% easy-routing share; users must validate with their own evals. Hosted open-weight GPT-OSS on Groq is included because Groq Llama became enterprise-only (see PRICING_SOURCES.md).
