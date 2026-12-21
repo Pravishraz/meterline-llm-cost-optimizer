@@ -1,0 +1,5 @@
+# Unit Economics (draft — Pradeep to personalise, 300-700 words)
+Customer value: a team spending $10k/month saving 30% saves $3k/month = $36k/year. Meterline committed capacity at 20% off list plus optimisation fee could charge e.g. $500/month or 15% of verified savings — value >> price.
+Funnel assumptions to validate: report -> email 25%, email -> call 15% (high-savings segment), call -> paying customer 20%. So 1,000 reports -> 250 emails -> 38 calls -> 8 customers.
+CAC by channel: organic/share loop near $0 marginal, community launches time-cost only, direct outreach ~$50/customer in founder time. Blended CAC target under $200 vs LTV: $500/mo x 18 months = $9,000 gross, even at 50% margin LTV/CAC > 20.
+Path to $1M ARR in 18 months: $1M ARR = ~167 customers at $500/mo. At 8 customers per 1,000 reports, need ~21,000 reports over 18 months (~1,160/month), plausible with SEO + share loop if report completion stays high. Maths shown; every rate is an assumption to replace with measured data. TODO Pradeep sanity-check pricing with conversations.
