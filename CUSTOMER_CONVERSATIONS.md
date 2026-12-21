@@ -1,5 +1,5 @@
 # Customer Conversations
-STATUS: AWAITING PRADEEP'S REAL CONVERSATIONS. Do not submit with invented interviews — assignment says invented interviews are instant rejection.
+STATUS: AWAITING PRADEEP'S REAL CONVERSATIONS. Do not submit with invented interviews — invented interviews are not acceptable.
 Template per conversation (150-300 words): name/initials, role, company stage, approximate monthly LLM spend, 3+ direct quotes, most surprising point, product change caused.
 ## Conversation 1 — TODO
 ## Conversation 2 — TODO
