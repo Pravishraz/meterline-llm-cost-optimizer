@@ -1,6 +1,6 @@
 # Meterline — LLM Cost Optimizer
 Free, no-login web app that shows a team what its LLM workload really costs, which cheaper models still meet its quality bar, and which pricing levers (caching, batch, routing, committed capacity) it is missing. Built for engineering leads who own an LLM bill and suspect they are overpaying.
-Deployed URL: TODO add after Vercel deploy. Demo video: TODO add link.
+Deployed URL: https://meterline-llm-cost-optimizer-pi.vercel.app Demo video: TODO add link.
 Screenshots: TODO add 3+ screenshots (intake, results, shareable report) under docs/ and embed here.
 ## Quick start
 `npm install && cp .env.example .env.local && npm run dev` — manual form works with no keys. Plain-English intake needs `GEMINI_API_KEY`.
