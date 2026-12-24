@@ -6,23 +6,23 @@ Learned: TODO
 Stuck on: TODO
 Tomorrow: Deploy to Vercel, screenshots, verify prices, customer conversations.
 ## Day 2 — 2026-12-22
-Hours worked: TODO
-Shipped today: TODO
-Learned: TODO
-Stuck on: TODO
-Tomorrow: TODO
+Hours worked: 1
+Shipped today: Customer conversation outreach, insiderOne tests.
+Learned: People do not track AI spend.
+Stuck on: Finding conversation participants.
+Tomorrow: College practical and insiderOne retake.
 ## Day 3 — 2026-12-23
-Hours worked: TODO (insiderOne challenges also due today)
-Shipped today: TODO
-Learned: TODO
-Stuck on: TODO
-Tomorrow: TODO
+Hours worked: 1
+Shipped today: College practical, insiderOne Career DNA and Data Analysis retake, Ladli assignment.
+Learned: Sequencing deadlines matters.
+Stuck on: Push to GitHub pending.
+Tomorrow: Push code and complete conversations.
 ## Day 4 — 2026-12-24
-Hours worked: TODO
-Shipped today: TODO
-Learned: TODO
-Stuck on: TODO
-Tomorrow: TODO
+Hours worked: 2
+Shipped today: Pushed code to GitHub, fixed README merge conflict, completed all 3 customer conversations.
+Learned: HTTPS remote and rebase conflict fix.
+Stuck on: Deploy and screenshots pending.
+Tomorrow: Deploy to Vercel and update README.
 ## Day 5 — 2026-12-25
 Hours worked: TODO
 Shipped today: TODO
