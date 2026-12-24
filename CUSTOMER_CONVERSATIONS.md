@@ -16,5 +16,32 @@ Direct quotes:
 
 **Product change caused:** Results page must show quality tier beside every cheaper recommendation and state the easy/hard routing split clearly, so users can judge whether savings keep accuracy.
 
-## Conversation 2 — TODO
-## Conversation 3 — TODO
+## Conversation 2 — Pavitra Sisodia, Junior Developer
+- **Role / stage:** Junior Developer, working on AI/ML and automation projects, planning an automation agency
+- **Approximate monthly AI spend:** no fixed budget, API expenses not tracked separately, prefers free or affordable options
+
+Pavitra mainly uses ChatGPT for programming, debugging, learning, brainstorming, documentation and project planning, and Claude for coding, code reviews, understanding codebases and automation work. He has not faced a major API billing issue, but knows unnecessary API calls, expensive models for simple tasks and inefficient token usage raise costs. He prioritises quality for complex tasks and a faster affordable model for repetitive work, balancing quality, speed and cost. He would try a savings tool if it explains how it works, protects API keys/data, and keeps output quality.
+
+Direct quotes:
+- "I don't think every task requires the most expensive model."
+- "My preference would be to balance quality, speed, and cost."
+- "I wouldn't trust the savings claim blindly."
+
+**Most surprising point:** Trust and API-key safety matter as much as savings percentage.
+
+**Product change caused:** Explain calculation method and no-key-needed intake clearly on results page.
+
+## Conversation 3 — Yashashvi Tandon, College Student
+- **Role / stage:** College student, Pradeep's college mate
+- **Approximate monthly AI spend:** ₹0, uses free versions of ChatGPT, Gemini and Claude
+
+Yashashvi uses free ChatGPT, Gemini and Claude like most students, so monthly spend is zero and subscriptions vary by need. Bill waste depends on the student, and model choice depends on personal comfort. He said trust in a savings tool depends on whether the suggested tools actually work well.
+
+Direct quotes:
+- "Different students use different AI tools for their work."
+- "AI subscriptions vary by month, depending on the student."
+- "Whether the bill was too high, only they know it."
+
+**Most surprising point:** Students on free tiers have no bill to optimise today, but are future paying users.
+
+**Product change caused:** Keep free-tier honest messaging, no invented savings for zero spend.
