@@ -4,6 +4,12 @@
 
 Free, no-login web app that shows a team what its LLM workload really costs, which cheaper models still meet its quality bar, and which pricing levers (caching, batch, routing, committed capacity) it is missing. Built for engineering leads who own an LLM bill and suspect they are overpaying.
 
+## Screenshots
+
+![Intake](docs/intake.jpg)
+![Results](docs/results.jpg)
+![Report](docs/report.jpg)
+
 ## Try it in 30 seconds
 
 1. Open the live app.
