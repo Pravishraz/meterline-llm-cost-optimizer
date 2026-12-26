@@ -24,14 +24,14 @@ Learned: HTTPS remote and rebase conflict fix.
 Stuck on: Deploy and screenshots pending.
 Tomorrow: Deploy to Vercel and update README.
 ## Day 5 — 2026-12-25
-Hours worked: TODO
-Shipped today: TODO
-Learned: TODO
-Stuck on: TODO
-Tomorrow: TODO
+Hours worked: 2
+Shipped today: Deployed to Vercel, added README screenshots.
+Learned: Vercel deploy and screenshot docs.
+Stuck on: None.
+Tomorrow: Final polish.
 ## Day 6 — 2026-12-26
-Hours worked: TODO
-Shipped today: TODO final polish, submit before 27 Dec 11:59pm IST
-Learned: TODO
-Stuck on: TODO
-Tomorrow: Submit / buffer.
+Hours worked: 1
+Shipped today: Final polish and verified live site, README screenshots and conversations.
+Learned: Final checks before submit.
+Stuck on: None.
+Tomorrow: Final commit and submit with buffer.
